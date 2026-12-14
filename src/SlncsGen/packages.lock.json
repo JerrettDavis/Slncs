@@ -26,15 +26,15 @@
       },
       "System.Collections.Immutable": {
         "type": "Direct",
-        "requested": "[11.0.0, )",
-        "resolved": "11.0.0",
-        "contentHash": "Z3pTTvMGhsThIfPDboJDwBY+yCqfNCpYyL4fcPCNo4rVYhlS7Kmg4nkABanRYRSVDPZ3qiXPdGymBzMDuawPNg=="
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "Y57QYFHx4vSNqcGf46GUqk224aKijLzXSHtI53mCuGe9QZfvuEfnP7jPJwmlhO0XUn3Kw+nevHhl3Yicg1/ldg=="
       },
       "System.CommandLine": {
         "type": "Direct",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "swNpSTl0iYJeBuvYYfaY+VxzZ5YC8wklwkqDCNOq2aTQqJzjauJfh/O3Zw93nwxspWrxvZTjT45f8VPR0ParEA=="
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "lkqtQZGPFAeKvizrKh+j8VXebU3eKAPLx/Va1mgWuljZ5960DzoaqSoX6rSLxANFAboA0J2Le0Y0We1gXh1Lyw=="
       },
       "Microsoft.CodeAnalysis.Analyzers": {
         "type": "Transitive",
@@ -91,15 +91,15 @@
       },
       "System.Collections.Immutable": {
         "type": "Direct",
-        "requested": "[11.0.0, )",
-        "resolved": "11.0.0",
-        "contentHash": "Z3pTTvMGhsThIfPDboJDwBY+yCqfNCpYyL4fcPCNo4rVYhlS7Kmg4nkABanRYRSVDPZ3qiXPdGymBzMDuawPNg=="
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "Y57QYFHx4vSNqcGf46GUqk224aKijLzXSHtI53mCuGe9QZfvuEfnP7jPJwmlhO0XUn3Kw+nevHhl3Yicg1/ldg=="
       },
       "System.CommandLine": {
         "type": "Direct",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "swNpSTl0iYJeBuvYYfaY+VxzZ5YC8wklwkqDCNOq2aTQqJzjauJfh/O3Zw93nwxspWrxvZTjT45f8VPR0ParEA=="
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "lkqtQZGPFAeKvizrKh+j8VXebU3eKAPLx/Va1mgWuljZ5960DzoaqSoX6rSLxANFAboA0J2Le0Y0We1gXh1Lyw=="
       },
       "Microsoft.CodeAnalysis.Analyzers": {
         "type": "Transitive",
@@ -168,15 +168,15 @@
       },
       "System.Collections.Immutable": {
         "type": "Direct",
-        "requested": "[11.0.0, )",
-        "resolved": "11.0.0",
-        "contentHash": "Z3pTTvMGhsThIfPDboJDwBY+yCqfNCpYyL4fcPCNo4rVYhlS7Kmg4nkABanRYRSVDPZ3qiXPdGymBzMDuawPNg=="
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "Y57QYFHx4vSNqcGf46GUqk224aKijLzXSHtI53mCuGe9QZfvuEfnP7jPJwmlhO0XUn3Kw+nevHhl3Yicg1/ldg=="
       },
       "System.CommandLine": {
         "type": "Direct",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "swNpSTl0iYJeBuvYYfaY+VxzZ5YC8wklwkqDCNOq2aTQqJzjauJfh/O3Zw93nwxspWrxvZTjT45f8VPR0ParEA=="
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "lkqtQZGPFAeKvizrKh+j8VXebU3eKAPLx/Va1mgWuljZ5960DzoaqSoX6rSLxANFAboA0J2Le0Y0We1gXh1Lyw=="
       },
       "Microsoft.CodeAnalysis.Analyzers": {
         "type": "Transitive",
